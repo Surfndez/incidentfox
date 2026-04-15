@@ -19,7 +19,7 @@ dependencies = [
     "langfuse>=2.0.0",
     "datadog-api-client>=2.20.0",
     "httpx>=0.28.1",
-    "requests>=2.32.5",
+    "requests>=2.33.0",
 
     # VCS & Collaboration
     "PyGithub>=2.1.0",
